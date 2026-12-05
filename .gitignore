@@ -1,0 +1,20 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[oc]
+.ipynb_checkpoints/
+.venv/
+
+# Secrets
+.env
+
+# Vector database (rebuilt by ingest)
+vector_stores/
+vector_store/
+
+# Conversation memory (SqliteSaver checkpoints)
+memory.db*
